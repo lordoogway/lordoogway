@@ -9,6 +9,7 @@ This is my new profile due to my previous one (cptnsaveahoe) was suspended.
 - Always experimenting with something new (every fucking day.)
 
 **Contacts:**
+
 You can reach me on two different platforms if you wish.
 
 - Discord: casperinoferrari
