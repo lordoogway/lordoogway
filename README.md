@@ -1,16 +1,20 @@
-## Hi there 👋
+# Lord Oogway's Profile
+This is my new profile due to my previous one (cptnsaveahoe) was suspended.
 
-<!--
-**lordoogway/lordoogway** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Facts about me:**
+- Self-taught programmer with a strong interest in cybersecurity and software development
+- Primarily work with Python, but also have experience with C#, C++ & Javascript
+- Former Minecraft Skript (.sk) developer, with several years of experience
+- Particulary interested in red-teaming, threat intelligence, osint & infrastructure security
+- Always experimenting with something new (every fucking day.)
 
-Here are some ideas to get you started:
+**Contacts:**
+You can reach me on two different platforms if you wish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Discord: casperinoferrari
+- Gmail: casperinoferrari@gmail.com
+
+
+
+Peace out
+
