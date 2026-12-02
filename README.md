@@ -6,7 +6,7 @@ This is my new profile due to my previous one (cptnsaveahoe) was suspended.
 - Primarily work with Python, but also have experience with C#, C++ & Javascript
 - Former Minecraft Skript (.sk) developer, with several years of experience
 - Particulary interested in red-teaming, threat intelligence, osint & infrastructure security
-- Always experimenting with something new (every fucking day.)
+- Always experimenting with something new (every fucking day.)g
 
 **Contacts:**
 - Discord: casperinoferrari
