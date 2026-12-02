@@ -8,10 +8,10 @@ This is my new profile due to my previous one (cptnsaveahoe) was suspended.
 - Particulary interested in red-teaming, threat intelligence, osint & infrastructure security
 - Always experimenting with something new (every fucking day.)
 
-**Contacts:** You can reach me on two different platforms if you wish.
-
+**Contacts:**
 - Discord: casperinoferrari
 - Gmail: casperinoferrari@gmail.com
+- Can't promise I will answer btw 
 
 
 
